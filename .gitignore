@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and editors
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Generated experiments and large local assets
+runs/
+outputs/
+checkpoints/
+models/
+images/
+*.log
+
+# Build products
+build/
+dist/
+*.egg-info/

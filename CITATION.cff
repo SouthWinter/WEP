@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Witness Evidence Portfolios (WEP)"
+type: software
+version: 1.0.0
+date-released: 2026-08-08
+repository-code: "https://github.com/SouthWinter/WEP"
+url: "https://arxiv.org/abs/2607.27667"
+license: Apache-2.0
+authors:
+  - family-names: Liu
+    given-names: Feixiang
+  - family-names: Wang
+    given-names: Shiye
+  - family-names: Qiu
+    given-names: Qiang
+  - family-names: Wang
+    given-names: Zheng
+preferred-citation:
+  type: article
+  title: "Witness Evidence Portfolios: Single-Prefill Risk Detection for Closed Multimodal Answers"
+  year: 2026
+  journal: "arXiv preprint arXiv:2607.27667"
+  url: "https://arxiv.org/abs/2607.27667"
+  authors:
+    - family-names: Liu
+      given-names: Feixiang
+    - family-names: Wang
+      given-names: Shiye
+    - family-names: Qiu
+      given-names: Qiang
+    - family-names: Wang
+      given-names: Zheng
